@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/choop-advent/static/css/main.82727377.css",
+    "main.js": "/choop-advent/static/js/main.1e16f8cc.js",
+    "static/js/453.46e966b1.chunk.js": "/choop-advent/static/js/453.46e966b1.chunk.js",
+    "index.html": "/choop-advent/index.html",
+    "main.82727377.css.map": "/choop-advent/static/css/main.82727377.css.map",
+    "main.1e16f8cc.js.map": "/choop-advent/static/js/main.1e16f8cc.js.map",
+    "453.46e966b1.chunk.js.map": "/choop-advent/static/js/453.46e966b1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.82727377.css",
+    "static/js/main.1e16f8cc.js"
+  ]
+}
