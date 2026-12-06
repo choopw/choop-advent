@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/choop-advent/static/css/main.81c14ff2.css",
-    "main.js": "/choop-advent/static/js/main.d0386a08.js",
+    "main.js": "/choop-advent/static/js/main.b80c2970.js",
     "static/js/685.748f451e.chunk.js": "/choop-advent/static/js/685.748f451e.chunk.js",
     "static/media/marble-tex-1.png": "/choop-advent/static/media/marble-tex-1.46fc03add70183df964c.png",
     "index.html": "/choop-advent/index.html"
   },
   "entrypoints": [
     "static/css/main.81c14ff2.css",
-    "static/js/main.d0386a08.js"
+    "static/js/main.b80c2970.js"
   ]
 }
